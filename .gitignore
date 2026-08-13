@@ -1,0 +1,5 @@
+node_modules/
+tool-output/*
+!tool-output/.gitkeep
+coverage/
+.nyc_output/
